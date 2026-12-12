@@ -1,0 +1,8 @@
+{
+  "name": "E-Startup Group Telecom",
+  "description": "Plateforme B2B de vente de matériel informatique, intégration télécoms, suivi en temps réel des interventions techniques, portail factures et comptabilité automatisée.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
